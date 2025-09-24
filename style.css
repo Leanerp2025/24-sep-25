@@ -1,0 +1,1344 @@
+/* General Body Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Main Container */
+.container {
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Header */
+.main-header {
+    background-color: #ffffff;
+    color: #343a40;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid #dee2e6;
+}
+
+.main-header .logo {
+    font-size: 1.75em;
+    font-weight: 700;
+    color: #007bff;
+}
+
+.main-header .user-email-display {
+    font-size: 1em;
+    display: flex;
+    align-items: center;
+    color: #495057;
+}
+
+.main-header .user-email-display .material-symbols-outlined {
+    margin-right: 8px;
+    color: #6c757d;
+}
+
+.main-header .btn-logout {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+.main-header .btn-logout .material-symbols-outlined {
+    margin-right: 6px;
+}
+
+.main-header .btn-logout:hover {
+    background-color: #c82333;
+}
+
+/* Card Styles */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.06);
+    transform: translateY(-3px);
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #343a40;
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.card h2 .arrow-icon {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+.card h2 .arrow-icon:hover {
+    color: #0056b3;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #495057;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1050;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal.show {
+    display: block;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 550px;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close {
+    color: #aaa;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 32px;
+    font-weight: bold;
+    display: none; /* Hide the close button */
+}
+
+.close:hover,
+.close:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Floating Action Button (FAB) */
+.fab {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background-color: #007bff;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.fab:hover {
+    background-color: #0069d9;
+    transform: scale(1.1);
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.video-item {
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    background-color: #fff;
+}
+
+.video-item:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
+}
+
+.video-thumbnail {
+    width: 100%;
+    height: 180px;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-thumbnail video {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #343a40;
+}
+
+.video-actions a {
+    color: #007bff;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 500;
+}
+
+.video-actions a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* Search Form */
+.search-form {
+    position: relative;
+    width: 320px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ced4da;
+    border-radius: 30px;
+    background-color: #f1f3f5;
+    transition: all 0.3s ease;
+}
+
+.search-form:focus-within {
+    border-color: #007bff;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.2);
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    background: none;
+    outline: none;
+    padding: 12px 20px;
+    font-size: 1em;
+}
+
+.search-btn, .clear-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.3s ease;
+}
+
+.clear-btn {
+    padding: 0 5px 0 15px;
+    display: none;
+}
+
+.search-btn {
+    padding: 0 15px 0 5px;
+}
+
+/* Suggestions Dropdown */
+.suggestions-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    display: none;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.suggestion-item:hover {
+    background-color: #f1f3f5;
+}
+
+/* Video Details Section */
+.video-details-section {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background-color: #ffffff;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.video-details-heading {
+    color: #333;
+    font-size: 1.4em;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 12;
+    background-color: #ffffff;
+    padding: 15px 20px;
+    margin: 0 0 15px 0;
+    border-bottom: 2px solid #e9ecef;
+}
+
+/* Video Details Table */
+.video-details-table-container {
+    max-height: 400px; /* Adjust this value as needed */
+    overflow-y: auto;
+    position: relative;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    margin: 0 20px;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+.video-details-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* This is the key change */
+    margin-top: 20px;
+    font-size: 0.9em;
+    min-width: 700px; /* Ensure horizontal scroll on smaller screens */
+}
+
+.video-details-table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    color: #333;
+}
+
+.video-details-table th,
+.video-details-table td {
+    padding: 12px 15px;
+    border: 1px solid #e9ecef;
+    text-align: left;
+}
+
+.video-details-table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    border-right: 1px solid #dee2e6;
+}
+
+.video-details-table th:last-child {
+    border-right: none;
+}
+
+.video-details-table tbody tr:nth-child(even) {
+    background-color: #fefefe;
+}
+
+.video-details-table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+.video-details-table input[type="text"],
+.video-details-table select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 0.9em;
+}
+
+.video-details-table input[type="text"]:focus,
+.video-details-table select:focus {
+    border-color: #80bdff;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.time-input-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.time-input-container input {
+    flex-grow: 1;
+}
+
+.btn-get-time, .btn-play-time {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-get-time:hover, .btn-play-time:hover {
+    background-color: #e9ecef;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 0.85em;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.save-details-button-container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+/* Remove bottom gap for buttons in Possible Improvements card */
+.new-table-card .save-details-button-container {
+    margin-bottom: 0;
+}
+
+.btn-small {
+    padding: 8px 15px;
+    font-size: 0.9em;
+}
+
+/* Item and Video Cards (for dashboard and video grid) */
+.item-card, .video-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: #fff;
+    transition: box-shadow 0.3s ease;
+}
+
+.item-card:hover, .video-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.video-card a {
+    text-decoration: none;
+    color: #212529;
+    font-weight: 500;
+}
+
+.current-check {
+    color: #28a745;
+    font-size: 18px;
+    vertical-align: middle;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #dc3545;
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Generic list container for items inside dashboard cards */
+.item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Header row inside an item card to align name and actions */
+.item-card-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Actions container on the right side of an item card header */
+.item-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Filename/title styling inside item card */
+.item-card .file-name {
+    font-weight: 500;
+    color: #343a40;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Reusable arrow icon button */
+.arrow-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+    background-color: #f8f9fa;
+    color: #007bff;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.arrow-icon:hover {
+    background-color: #e9f2ff;
+    border-color: #cfe2ff;
+    color: #0056b3;
+}
+
+/* Dashboard Grid Container */
+.dashboard-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+
+.welcome-card {
+    grid-column: 1 / 4;
+    margin-bottom: 25px;
+}
+
+.card {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1100px) {
+    .dashboard-grid-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 700px) {
+    .dashboard-grid-container {
+        grid-template-columns: 1fr;
+    }
+    .welcome-card {
+        grid-column: 1 / 2;
+    }
+}
+
+.item-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 992px) {
+    .dashboard-grid-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid-container {
+        grid-template-columns: 1fr; /* 1 column on small screens */
+    }
+}
+
+/* Video Player Wrapper */
+.video-player-wrapper {
+    width: 45%; /* Reduced width to better proportion with reduced height */
+    margin-left: 0; /* Move to left */
+    margin-right: auto; /* Push to left */
+    height: 100%; /* Fill full height of parent container */
+    display: flex;
+    flex-direction: column;
+}
+
+.video-player-wrapper video#videoPlayer {
+    height: 100% !important;
+    max-height: none !important;
+    width: 100% !important;
+    object-fit: contain !important;
+    flex: 1;
+    min-height: 0;
+}
+
+/* ===== POSSIBLE IMPROVEMENTS SECTION - CLEAN VERSION ===== */
+
+/* ===== POSSIBLE IMPROVEMENTS SECTION - CLEAN VERSION ===== */
+.possible-improvements-card {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    overflow: hidden;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.improvements-header {
+    margin: 0 !important;
+    padding: 10px 18px 0 18px !important;
+    background: #fff;
+    flex-shrink: 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.improvements-header h2 {
+    font-size: 1.1em;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-weight: 600;
+    color: #333;
+    line-height: 1 !important;
+    border: none !important;
+}
+
+.improvements-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: #1976d2;
+    font-size: 1.5em;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.icon-btn:hover {
+    background: #e3f2fd;
+}
+
+.improvements-table-container {
+    margin: 0 18px 0 18px !important;
+    padding: 0 !important;
+    border-radius: 6px;
+    border: 1px solid #f0f0f0;
+    background: #fafbfc;
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.improvements-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures column widths are respected */
+}
+
+.improvements-table th {
+    padding: 8px 12px !important;
+    text-align: left !important;
+    font-weight: 600 !important;
+    color: #495057 !important;
+    background: #f8f9fa !important;
+    border-bottom: 2px solid #dee2e6 !important;
+    
+    /* Sticky header styles */
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 10 !important;
+}
+
+.improvements-table td {
+    padding: 6px 12px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+/* Apply wrapping only to Improvement and Benefit columns */
+.improvements-table td:nth-child(3),
+.improvements-table td:nth-child(4) {
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.improvements-table textarea.form-control {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    resize: vertical;
+    min-height: 34px; /* Ensure a consistent minimum height */
+    white-space: normal; /* Allow wrapping */
+    word-wrap: break-word;
+}
+
+.improvements-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.improvements-table tbody {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.improvements-table tbody tr {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.improvements-table tbody tr:last-child td {
+    border-bottom: none !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 2px !important;
+}
+
+.improvements-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.improvements-table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+/* Form inputs */
+.possible-improvements-card input[type="text"] {
+    width: 100%;
+    padding: 2px 4px !important;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 0.9em;
+    box-sizing: border-box;
+    margin: 0 !important;
+}
+
+.possible-improvements-card select {
+    width: 100%;
+    padding: 2px 4px !important;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 0.9em;
+    box-sizing: border-box;
+    background-color: #fff;
+    cursor: pointer;
+    margin: 0 !important;
+}
+
+.possible-improvements-card select:focus,
+.possible-improvements-card input[type="text"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Enhanced delete button */
+.possible-improvements-card .delete-row-btn {
+    background: #dc3545 !important;
+    color: white !important;
+    border: none !important;
+    padding: 4px 8px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 0.8em !important;
+    margin: 0 !important;
+    transition: all 0.2s ease !important;
+    min-width: 50px !important;
+    text-align: center !important;
+}
+
+.possible-improvements-card .delete-row-btn:hover {
+    background: #c53030 !important;
+    transform: scale(1.05) !important;
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3) !important;
+}
+
+.possible-improvements-card .delete-row-btn:active {
+    transform: scale(0.95) !important;
+}
+
+/* Ensure no extra spacing anywhere */
+.possible-improvements-card * {
+    box-sizing: border-box;
+}
+
+.possible-improvements-card > * {
+    margin: 0 !important;
+}
+
+.possible-improvements-card > *:not(:last-child) {
+    margin-bottom: 0 !important;
+}
+
+
+
+#improvementsTableBody:empty {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Final spacing control - ensure table fits content exactly */
+.improvements-table {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+}
+
+/* Minimize gap between video player and improvements */
+.video-player-wrapper {
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+}
+
+.possible-improvements-card {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    gap: 0 !important;
+    border-radius: 8px !important;
+    max-width: none !important;
+    min-width: 350px !important;
+    flex: 1 !important;
+}
+
+.improvements-table-container {
+    gap: 0 !important;
+}
+
+/* Ensure tight layout */
+.dashboard-content > div {
+    margin: 0 !important;
+}
+
+/* Dashboard content layout */
+.dashboard-content {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    align-items: flex-start;
+}
+
+.video-player-card {
+    margin-right: 0 !important;
+    z-index: 10;
+    position: relative;
+}
+
+/* Video player wrapper equal width */
+.video-player-wrapper {
+    flex: 1 !important;
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Ensure both sections get equal width */
+.video-player-wrapper,
+.possible-improvements-card {
+    flex: 1 !important;
+    width: 50% !important;
+}
+
+
+
+/* Enable scrolling for table body */
+.improvements-table tbody {
+    max-height: 200px !important;
+    overflow-y: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-spacing: 0 !important;
+}
+
+.improvements-table thead tr {
+    width: 100% !important;
+    table-layout: fixed !important;
+    height: 40px !important;
+    min-height: 40px !important;
+    max-height: 40px !important;
+}
+
+.improvements-table tbody tr {
+    width: 100% !important;
+    table-layout: fixed !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-spacing: 0 !important;
+}
+
+/* Remove spacing when table has few rows */
+.improvements-table tbody:not(:empty) {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Remove gap between header and first row */
+.improvements-table thead + tbody {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.improvements-table thead + tbody tr:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Ensure no spacing in table structure */
+.improvements-table {
+    border-spacing: 0 !important;
+    border-collapse: collapse !important;
+}
+
+.improvements-table thead {
+    border-spacing: 0 !important;
+}
+
+.improvements-table tbody {
+    border-spacing: 0 !important;
+}
+
+/* Smooth scrolling for table body */
+.improvements-table tbody::-webkit-scrollbar {
+    width: 6px;
+}
+
+.improvements-table tbody::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.improvements-table tbody::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.improvements-table tbody::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Ensure all form elements respect column boundaries */
+.possible-improvements-card input[type="text"],
+.possible-improvements-card select {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 4px 6px !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 4px !important;
+    font-size: 0.85em !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+/* Specific width control for each column */
+.improvements-table th:nth-child(1),
+.improvements-table td:nth-child(1) {
+    width: 12% !important;
+    min-width: 80px !important;
+    max-width: 100px !important;
+}
+
+.improvements-table th:nth-child(2),
+.improvements-table td:nth-child(2) {
+    width: 18% !important;
+    min-width: 100px !important;
+    max-width: 120px !important;
+}
+
+.improvements-table th:nth-child(3),
+.improvements-table td:nth-child(3) {
+    width: 35% !important;
+    min-width: 150px !important;
+}
+
+.improvements-table th:nth-child(4),
+.improvements-table td:nth-child(4) {
+    width: 22% !important;
+    min-width: 100px !important;
+}
+
+.improvements-table th:nth-child(5),
+.improvements-table td:nth-child(5) {
+    width: 13% !important;
+    min-width: 60px !important;
+    max-width: 80px !important;
+}
+
+/* Table layout control */
+.improvements-table {
+    table-layout: fixed !important;
+    border-collapse: collapse !important;
+}
+
+/* Add vertical column separators for cleaner representation */
+.improvements-table th {
+    border-right: 2px solid #dee2e6 !important;
+    position: relative !important;
+}
+
+.improvements-table th:last-child {
+    border-right: none !important;
+}
+
+.improvements-table td {
+    border-right: 1px solid #e0e0e0 !important;
+    position: relative !important;
+}
+
+.improvements-table td:last-child {
+    border-right: none !important;
+}
+
+/* Enhanced column separators with subtle shadows */
+.improvements-table th::after,
+.improvements-table td::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, #d0d0d0, transparent);
+    pointer-events: none;
+}
+
+.improvements-table th:last-child::after,
+.improvements-table td:last-child::after {
+    display: none;
+}
+
+
+
+/* Enhanced table body styling */
+.improvements-table td {
+    padding: 2px 6px !important;
+    text-align: left;
+    border-bottom: 1px solid #ececec;
+    margin: 0 !important;
+    vertical-align: top;
+    background: #ffffff !important;
+}
+
+/* Row styling with better visual separation */
+.improvements-table tbody tr:nth-child(even) {
+    background-color: #fafbfc !important;
+}
+
+.improvements-table tbody tr:nth-child(even) td {
+    background-color: #fafbfc !important;
+}
+
+.improvements-table tbody tr:hover {
+    background-color: #f0f8ff !important;
+}
+
+.improvements-table tbody tr:hover td {
+    background-color: #f0f8ff !important;
+}
+
+/* Ensure Plyr video player fills its container height */
+.plyr, .plyr__video-wrapper {
+    height: 100% !important;
+    width: 100% !important;
+}
+
+/* Ensure video element fills Plyr container */
+.plyr video {
+    height: 100% !important;
+    width: 100% !important;
+    object-fit: contain !important;
+}
+
+.sticky-header {
+    position: -webkit-sticky; /* For Safari */
+    position: sticky;
+    top: 0;
+    background-color: #ffffff; /* Or match card background */
+    z-index: 10;
+    padding-bottom: 15px;
+    margin-left: -25px;
+    margin-right: -25px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 20px;
+    margin-top: -25px;
+}
+
+/* Sticky Video Player Section */
+.sticky-video-player {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 0;
+}
+
+/* Sticky Video Details Table Header - Positioned below video player */
+.sticky-video-details-header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 320px; /* Position below the video player section */
+    z-index: 90;
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 0;
+    padding: 10px 0;
+    width: 100%;
+}
+
+.video-details-table-header-sticky {
+    padding: 0 25px;
+    position: sticky;
+    top: 320px; /* Match the parent container */
+    z-index: 90;
+    background-color: #ffffff;
+}
+
+.video-details-table-header-only {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.9em;
+    min-width: 700px;
+}
+
+.video-details-table-header-only th {
+    background-color: #f8f9fa !important;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    color: #333 !important;
+    padding: 12px 15px;
+    border: 1px solid #e9ecef;
+    text-align: left;
+    position: sticky;
+    top: 320px; /* Position below video player section */
+    z-index: 90;
+}
+
+/* Video details section positioning */
+#videoDetailsSection {
+    position: relative;
+    z-index: 1;
+    background-color: #ffffff;
+    width: 100%;
+    margin-top: 0;
+    overflow: visible;
+}
+
+/* Ensure sticky works in main container */
+.main-content-wrapper {
+    overflow: visible;
+}
+
+.content-main-container {
+    overflow: visible;
+}
+
+/* Override sticky behavior for video capture file name */
+.sticky-header h2 {
+    position: static !important;
+}
+
+.sticky-header .form-group#videoCaptureSelection {
+    position: static !important;
+}
+
+.improvements-table-body td {
+    padding: 6px 12px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.improvements-table-header {
+    border-bottom: 2px solid #dee2e6;
+}
+
+.improvements-table-header th {
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #495057;
+    background: #f8f9fa;
+}
+
+/* Dashboard container with max-width and centered */
+body > main.container {
+    max-width: 1200px !important;
+    width: 100%;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+}
+
+.dashboard-grid-container {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.dashboard-content {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.card {
+    min-width: 0;
+    width: 100%;
+}
+
+/* --- Overrides for content.php sticky layout to remove gap --- */
+/* Make details section non-sticky and remove spacing */
+.video-details-section {
+    position: static !important;
+    margin-top: 0 !important;
+    padding: 0 !important;
+}
+
+/* Keep only the details header sticky and align it flush under player */
+.sticky-video-details-header {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: 315px !important; /* matches ~280px player + header paddings */
+    z-index: 90 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Header wrapper should not be sticky itself; the container above handles it */
+.video-details-table-header-sticky {
+    position: static !important;
+    top: auto !important;
+    margin: 0 !important;
+    padding: 0 25px !important;
+}
+
+/* Column headers should not be sticky individually to avoid double offsets */
+.video-details-table-header-only th {
+    position: static !important;
+    top: auto !important;
+    z-index: auto !important;
+}
